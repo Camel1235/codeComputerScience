@@ -1,3 +1,0 @@
-# codeComputerScience
-codeCompieterScience
-test
