@@ -10,7 +10,7 @@ library(tidyr)
 library(igraph)
 
 ### ------ Load data & flatten data ------ ###
-data <- fromJSON("C:/Users/camie/OneDrive - Erasmus University Rotterdam/Documents/Computer Science/Paper Computer Science/TVs-all-merged.json", simplifyVector = FALSE)
+data <- fromJSON("data", simplifyVector = FALSE)
 titles <- sapply(data, function(x) x[[1]]$title)
 
 # Flatten data; do not sort on modelID
@@ -768,5 +768,4 @@ p4 <- ggplot(averagedResults, aes(x = AvgFraction, y = BestF1)) +
 print(p1)
 print(p2)
 print(p3)
-
 print(p4)
